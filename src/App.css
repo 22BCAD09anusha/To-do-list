@@ -272,3 +272,49 @@ margin-top:6px;
 color:gray;
 
 }
+.dark .title{
+color:#ffffff;
+}
+
+.dark p{
+color:#eeeeee;
+}
+
+.dark .card{
+background:#2d2d2d;
+color:white;
+}
+
+.dark .task{
+color:white;
+}
+
+.dark .completed{
+color:#bbbbbb;
+}
+
+.dark small{
+color:#cfcfcf;
+}
+
+.dark .input{
+background:#333;
+color:white;
+}
+
+.dark .input::placeholder{
+color:#ccc;
+}
+
+.dark .progress{
+background:#444;
+}
+
+.dark .mode{
+background:white;
+}
+
+.dark .actions button{
+background:#444;
+color:white;
+}
